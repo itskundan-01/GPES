@@ -1,0 +1,118 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# PyTorch Models & Checkpoints
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+*.pkl
+*.pickle
+
+# Training Data & Datasets
+data/fer2013/
+data/raw/
+data/processed/
+data/archive/
+data/*.csv
+data/*.zip
+data/*.npy
+*.csv
+*.zip
+*.npy
+
+# Logs
+*.log
+logs/
+training_*.log
+*.out
+*.err
+
+# Outputs & Generated Files
+outputs/
+emoji_*.png
+*_output.png
+*Output*.png
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.cache
+temp/
+tmp/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Training Status Files
+.phase2_status.txt
+.COMPLETION_REPORT.txt
+.VERIFICATION_REPORT.txt
+
+# Large Model Files (optional - uncomment if you want to track small models)
+# models/*.pt
+# models/*.pth
+
+# Documentation Build Files
+docs/_build/
+docs/.doctrees/
+
+# Input Test Images (keep a few examples, ignore personal photos)
+# Uncomment if you want to track test images:
+# !inputHE1.jpg
+# !SadInput.jpg

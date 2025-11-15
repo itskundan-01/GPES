@@ -1,0 +1,53 @@
+# Facial Landmarks Configuration File
+# GPES Phase 1 - Facial Landmark Detection & Normalization
+
+## MediaPipe Face Mesh Settings
+mediapipe:
+  static_image_mode: false
+  max_num_faces: 1
+  min_detection_confidence: 0.5
+  refine_landmarks: true
+
+## Normalization Settings
+normalization:
+  method: "IDP"  # "STD" or "IDP" (Inter-Pupil Distance - recommended)
+  use_confidence_weighting: true
+  ipd_reference: 65.0  # Average IPD in mm
+
+## Processing Settings
+processing:
+  batch_size: 32
+  frame_skip: 1
+  max_frames_per_video: null  # null = process all frames
+  num_workers: 4
+
+## Validation Thresholds
+validation:
+  normalization_stability_threshold: 0.02
+  reconstruction_mse_threshold: 0.01
+  min_confidence_score: 0.5
+
+## Output Settings
+output:
+  format: "npz"  # NPZ format for efficient storage
+  save_landmarks: true
+  save_confidence: true
+  save_metadata: true
+  compress: true
+
+## Paths
+paths:
+  data_dir: "data/"
+  raw_images_dir: "data/raw/images/"
+  raw_videos_dir: "data/raw/videos/"
+  processed_dir: "data/processed/"
+  landmarks_output: "data/processed/facial_landmarks/"
+  outputs_dir: "outputs/"
+  logs_dir: "logs/"
+  models_dir: "models/"
+
+## Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/phase1.log"

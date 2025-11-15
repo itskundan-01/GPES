@@ -1,0 +1,3 @@
+Phase 1 – Facial Landmark Detector: MediaPipe’s Face Mesh (TensorFlow Lite) finds 468 facial landmarks from each image.
+Phase 2 – Expression Encoder: a custom PyTorch autoencoder that compresses those landmarks into a 512‑D latent expression code (trained on the FER2013 emotion dataset).
+Phase 3 – Expression-Aware Renderer: our bespoke NumPy/OpenCV renderer that turns the landmarks + latent code into the stylized emoji with emotion-specific geometry and colors.
